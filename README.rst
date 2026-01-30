@@ -33,7 +33,7 @@ feature or behavior! You never know which games students will engage with best.
 
 
 Testimonials
-------------
+-------------
 
 *"I love Free Python Games because the games are fun and they're easy to
 understand and change. I like making my own games now."*
